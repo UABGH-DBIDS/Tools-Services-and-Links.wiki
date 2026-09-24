@@ -80,3 +80,49 @@
 
 [i2B2 Web Client Help Documentation](https://i2b2.hs.uab.edu/webclient/help/I2B2_Webclient_Help_v1_8_1.pdf)
 </details>
+
+---
+
+<details>
+<summary>
+
+# Data Resources
+
+</summary>
+- MPOG
+- CARDIA
+- CNICS
+- T-MSIS (national medicaid claims 
+- PCORNet (OneFlorida+)
+- GRID (GIS)
+- SDOH Core
+- All of Us
+- AGHI
+- N3C
+- TriNetX
+- Cosmos
+- UK Biobank
+- Catalyst
+- Alabama Medicare 
+- Biorepositories
+- REGARDS
+- National Spinal Cord Injury Statistical Center (NSCISC)
+- Integrative Center for Aging Research
+- AR-Power
+- MarketScan
+- ACR Rise
+- CFAR
+- ADRC (Alzheimer’s)
+- Goute Registry
+- ACT Network
+- BIGDATA
+- Peer service 
+- UALCAN
+- NIAGADS
+- RISC
+</details>
+
+
+
+
+

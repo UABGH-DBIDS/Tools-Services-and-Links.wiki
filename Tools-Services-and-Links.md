@@ -90,36 +90,67 @@
 
 </summary>
 - MPOG
+
 - CARDIA
+
 - CNICS
+
 - T-MSIS (national medicaid claims 
+
 - PCORNet (OneFlorida+)
+
 - GRID (GIS)
+
 - SDOH Core
+
 - All of Us
+
 - AGHI
+
 - N3C
+
 - TriNetX
+
 - Cosmos
+
 - UK Biobank
+
 - Catalyst
+
 - Alabama Medicare 
+
 - Biorepositories
+
 - REGARDS
+
 - National Spinal Cord Injury Statistical Center (NSCISC)
+
 - Integrative Center for Aging Research
+
 - AR-Power
+
 - MarketScan
+
 - ACR Rise
+
 - CFAR
-- ADRC (Alzheimer’s)
-- Goute Registry
+
+- ADRC 
+
+- Gout Registry
+
 - ACT Network
+
 - BIGDATA
+
 - Peer service 
+
 - UALCAN
+
 - NIAGADS
+
 - RISC
+
 </details>
 
 
